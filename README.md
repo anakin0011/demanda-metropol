@@ -12,4 +12,4 @@ Analista interna de La Nueva Metropol S.A. (líneas 65, 194, 195, 228A y 365, AM
 https://datos.gob.ar/dataset/sube-cantidad-de-transacciones-usos-por-fecha
 Licencia: CC BY 4.0
 
-}
+Los CSV no se suben al repo por su tamaño. Para correr el notebook, descargar los archivos 2025 y 2026 de la fuente y guardarlos en `data/raw/`.
